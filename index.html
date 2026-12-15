@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071018" />
+    <meta name="description" content="LIFEVERSE — Your Life Is An Open World." />
+    <title>LIFEVERSE — Your Life Is An Open World</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="LIFEVERSE home">
+          <span class="brand-mark">L</span>
+          <span>LIFE<span class="brand-light">VERSE</span></span>
+        </a>
+        <div class="topbar-center"><span class="live-dot"></span> WORLD EXPLORER <span class="topbar-divider">/</span> AUSTRALIA</div>
+        <button class="profile-button" aria-label="Profile">EXPLORER <span class="avatar">E</span></button>
+      </header>
+
+      <main class="workspace">
+        <section class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR LIFE IS AN OPEN WORLD</div>
+          <h1>Everywhere is<br /><em>somewhere.</em></h1>
+          <p class="hero-subtitle">Explore the world. Find your places. Leave your mark.</p>
+        </section>
+
+        <section class="globe-stage" aria-label="Interactive 3D earth">
+          <div id="globeViz"></div>
+          <div class="globe-vignette"></div>
+          <div class="globe-caption"><span class="caption-kicker">NOW EXPLORING</span><strong id="focusTitle">AUSTRALIA</strong><span id="focusSubtitle">The world's open frontier</span></div>
+          <div class="globe-controls">
+            <button id="zoomIn" class="round-control" aria-label="Zoom in">+</button>
+            <button id="zoomOut" class="round-control" aria-label="Zoom out">−</button>
+            <button id="resetView" class="round-control reset-control" aria-label="Reset globe view">↺</button>
+          </div>
+          <div class="globe-hint">DRAG TO ROTATE <span>·</span> SCROLL TO EXPLORE</div>
+        </section>
+
+        <aside class="explore-panel">
+          <div class="panel-head">
+            <div><div class="panel-kicker">YOUR WORLD, YOUR STORY</div><h2>Explore Australia</h2></div>
+            <span class="country-code">AU</span>
+          </div>
+          <div class="map-switch" role="tablist" aria-label="Map mode">
+            <button class="map-tab active" data-mode="world" role="tab" aria-selected="true">World Map</button>
+            <button class="map-tab" data-mode="my" role="tab" aria-selected="false">My Map <span class="lock-mark">◌</span></button>
+          </div>
+          <div id="modeDescription" class="mode-description">Discover places and stories shared by explorers across Australia.</div>
+
+          <div class="section-label"><span>STATES & TERRITORIES</span><span>08</span></div>
+          <div id="stateList" class="state-list"></div>
+
+          <div class="section-label city-section-label"><span>FEATURED PLACES</span><span id="placeCount">06</span></div>
+          <div id="cityList" class="city-list"></div>
+          <div class="panel-foot"><span class="foot-dot"></span> PROTOTYPE DATA · NOT LIVE USER CONTENT</div>
+        </aside>
+
+        <div class="bottom-note"><span class="note-icon">◎</span><span>One planet. Countless stories. <strong>Start anywhere.</strong></span></div>
+      </main>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
